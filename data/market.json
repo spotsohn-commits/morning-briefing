@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:17:26.068Z",
+  "updated": "2026-11-29T22:20:47.214Z",
   "items": [
     {
       "symbol": "^KS11",
@@ -86,9 +86,9 @@
       "name": "금 (온스)",
       "group": "cmd",
       "currency": "USD",
-      "close": 3639.60009765625,
-      "change": 103.800048828125,
-      "changePct": 2.9356877480254457,
+      "close": 3668.5,
+      "change": 132.699951171875,
+      "changePct": 3.7530388975433135,
       "date": "2026-11-27"
     },
     {
@@ -96,9 +96,9 @@
       "name": "은 (온스)",
       "group": "cmd",
       "currency": "USD",
-      "close": 43.16699981689453,
-      "change": 3.115001678466797,
-      "changePct": 7.777393945991724,
+      "close": 43.70199966430664,
+      "change": 3.6500015258789062,
+      "changePct": 9.113157134542375,
       "date": "2026-11-27"
     },
     {
@@ -116,30 +116,30 @@
       "name": "비트코인",
       "group": "crypto",
       "currency": "KRW",
-      "close": 80667000,
-      "change": 155000,
-      "changePct": 0.19251788553259142,
-      "date": "2026-11-28"
+      "close": 81277000,
+      "change": 610000,
+      "changePct": 0.756195222333792,
+      "date": "2026-11-29"
     },
     {
       "symbol": "KRW-ETH",
       "name": "이더리움",
       "group": "crypto",
       "currency": "KRW",
-      "close": 2241000,
-      "change": -9000,
-      "changePct": -0.4,
-      "date": "2026-11-28"
+      "close": 2249000,
+      "change": 8000,
+      "changePct": 0.35698348951361,
+      "date": "2026-11-29"
     },
     {
       "symbol": "KRW-XRP",
       "name": "리플",
       "group": "crypto",
       "currency": "KRW",
-      "close": 1280,
-      "change": 4,
-      "changePct": 0.3134796238244514,
-      "date": "2026-11-28"
+      "close": 1279,
+      "change": -1,
+      "changePct": -0.078125,
+      "date": "2026-11-29"
     }
   ]
 }
