@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:16:46.135Z",
+  "updated": "2026-12-07T02:48:29.888Z",
   "items": [
     {
       "symbol": "^KS11",
@@ -116,30 +116,30 @@
       "name": "비트코인",
       "group": "crypto",
       "currency": "KRW",
-      "close": 59229000,
-      "change": -10969000,
-      "changePct": -15.625801304880483,
-      "date": "2026-12-05"
+      "close": 63199000,
+      "change": 3970000,
+      "changePct": 6.7027976160326865,
+      "date": "2026-12-06"
     },
     {
       "symbol": "KRW-ETH",
       "name": "이더리움",
       "group": "crypto",
       "currency": "KRW",
-      "close": 1807000,
-      "change": -330000,
-      "changePct": -15.44220870379036,
-      "date": "2026-12-05"
+      "close": 1958000,
+      "change": 151000,
+      "changePct": 8.35639180962922,
+      "date": "2026-12-06"
     },
     {
       "symbol": "KRW-XRP",
       "name": "리플",
       "group": "crypto",
       "currency": "KRW",
-      "close": 998,
-      "change": -114,
-      "changePct": -10.251798561151078,
-      "date": "2026-12-05"
+      "close": 1059,
+      "change": 61,
+      "changePct": 6.112224448897796,
+      "date": "2026-12-06"
     }
   ]
 }
