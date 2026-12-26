@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-25T01:38:57.625Z",
+  "updated": "2026-12-26T01:32:05.099Z",
   "items": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "group": "kr",
       "currency": "KRW",
-      "close": 5223.43994140625,
-      "change": 50.02978515625,
-      "changePct": 0.9670562287780137,
-      "date": "2026-12-23"
+      "close": 5246.43017578125,
+      "change": 22.990234375,
+      "changePct": 0.4401358995775223,
+      "date": "2026-12-24"
     },
     {
       "symbol": "^KQ11",
       "name": "코스닥",
       "group": "kr",
       "currency": "KRW",
-      "close": 740.530029296875,
-      "change": -3.739990234375,
-      "changePct": -0.5025044857685507,
-      "date": "2026-12-23"
+      "close": 737.22998046875,
+      "change": -3.300048828125,
+      "changePct": -0.44563335686175476,
+      "date": "2026-12-24"
     },
     {
       "symbol": "005930.KS",
@@ -76,10 +76,10 @@
       "name": "SOXL",
       "group": "us",
       "currency": "USD",
-      "close": 40.04999923706055,
-      "change": 1.8999977111816406,
-      "changePct": 4.980334561435822,
-      "date": "2026-12-23"
+      "close": 38.77000045776367,
+      "change": -1.279998779296875,
+      "changePct": -3.196002006692722,
+      "date": "2026-12-24"
     },
     {
       "symbol": "GC=F",
@@ -96,9 +96,9 @@
       "name": "은 (온스)",
       "group": "cmd",
       "currency": "USD",
-      "close": 42.75299835205078,
-      "change": 1.2919998168945312,
-      "changePct": 3.116181140208186,
+      "close": 42.42399978637695,
+      "change": 0.9630012512207031,
+      "changePct": 2.3226677727120832,
       "date": "2026-12-24"
     },
     {
@@ -116,30 +116,30 @@
       "name": "비트코인",
       "group": "crypto",
       "currency": "KRW",
-      "close": 66065000,
-      "change": 2877000,
-      "changePct": 4.553079698676964,
-      "date": "2026-12-24"
+      "close": 66663000,
+      "change": 598000,
+      "changePct": 0.9051691515931279,
+      "date": "2026-12-25"
     },
     {
       "symbol": "KRW-ETH",
       "name": "이더리움",
       "group": "crypto",
       "currency": "KRW",
-      "close": 2122000,
-      "change": 95000,
-      "changePct": 4.686729156388751,
-      "date": "2026-12-24"
+      "close": 2123000,
+      "change": 1000,
+      "changePct": 0.0471253534401508,
+      "date": "2026-12-25"
     },
     {
       "symbol": "KRW-XRP",
       "name": "리플",
       "group": "crypto",
       "currency": "KRW",
-      "close": 1093,
-      "change": 66,
-      "changePct": 6.426484907497566,
-      "date": "2026-12-24"
+      "close": 1099,
+      "change": 6,
+      "changePct": 0.5489478499542544,
+      "date": "2026-12-25"
     }
   ]
 }
