@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-28T01:32:25.975Z",
+  "updated": "2026-12-29T03:55:58.310Z",
   "items": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "group": "kr",
       "currency": "KRW",
-      "close": 5246.43017578125,
-      "change": 22.990234375,
-      "changePct": 0.4401358995775223,
-      "date": "2026-12-24"
+      "close": 5139.08984375,
+      "change": -107.34033203125,
+      "changePct": -2.045968943354247,
+      "date": "2026-12-28"
     },
     {
       "symbol": "^KQ11",
       "name": "코스닥",
       "group": "kr",
       "currency": "KRW",
-      "close": 737.22998046875,
-      "change": -3.300048828125,
-      "changePct": -0.44563335686175476,
-      "date": "2026-12-24"
+      "close": 737.7000122070312,
+      "change": 0.47003173828125,
+      "changePct": 0.06375646009165167,
+      "date": "2026-12-28"
     },
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
       "group": "kr",
       "currency": "KRW",
-      "close": 183700,
-      "change": 2900,
-      "changePct": 1.6039823008849559,
-      "date": "2026-12-24"
+      "close": 178700,
+      "change": -5000,
+      "changePct": -2.7218290691344587,
+      "date": "2026-12-28"
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
       "group": "kr",
       "currency": "KRW",
-      "close": 1178000,
-      "change": 1000,
-      "changePct": 0.08496176720475786,
-      "date": "2026-12-24"
+      "close": 1134000,
+      "change": -44000,
+      "changePct": -3.7351443123938877,
+      "date": "2026-12-28"
     },
     {
       "symbol": "^DJI",
       "name": "다우존스",
       "group": "us",
       "currency": "USD",
-      "close": 50539.1484375,
-      "change": 432.6875,
-      "changePct": 0.8635363422288199,
-      "date": "2026-12-24"
+      "close": 50481.921875,
+      "change": -57.2265625,
+      "changePct": -0.11323214630489883,
+      "date": "2026-12-28"
     },
     {
       "symbol": "^IXIC",
       "name": "나스닥",
       "group": "us",
       "currency": "USD",
-      "close": 25187.150390625,
-      "change": 158.189453125,
-      "changePct": 0.6320256502857471,
-      "date": "2026-12-24"
+      "close": 25090.630859375,
+      "change": -96.51953125,
+      "changePct": -0.38320941334405934,
+      "date": "2026-12-28"
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "group": "us",
       "currency": "USD",
-      "close": 7430.93017578125,
-      "change": 52.490234375,
-      "changePct": 0.7114001711992785,
-      "date": "2026-12-24"
+      "close": 7418.97021484375,
+      "change": -11.9599609375,
+      "changePct": -0.16094836924292039,
+      "date": "2026-12-28"
     },
     {
       "symbol": "SOXL",
       "name": "SOXL",
       "group": "us",
       "currency": "USD",
-      "close": 38.77000045776367,
-      "change": -1.279998779296875,
-      "changePct": -3.196002006692722,
-      "date": "2026-12-24"
+      "close": 39.63999938964844,
+      "change": 0.8699989318847656,
+      "changePct": 2.2440003136769344,
+      "date": "2026-12-28"
     },
     {
       "symbol": "GC=F",
@@ -116,30 +116,30 @@
       "name": "비트코인",
       "group": "crypto",
       "currency": "KRW",
-      "close": 67221000,
-      "change": 571000,
-      "changePct": 0.8567141785446362,
-      "date": "2026-12-27"
+      "close": 65457000,
+      "change": -1764000,
+      "changePct": -2.6241799437675724,
+      "date": "2026-12-28"
     },
     {
       "symbol": "KRW-ETH",
       "name": "이더리움",
       "group": "crypto",
       "currency": "KRW",
-      "close": 2148000,
-      "change": 19000,
-      "changePct": 0.8924377642085486,
-      "date": "2026-12-27"
+      "close": 2076000,
+      "change": -72000,
+      "changePct": -3.35195530726257,
+      "date": "2026-12-28"
     },
     {
       "symbol": "KRW-XRP",
       "name": "리플",
       "group": "crypto",
       "currency": "KRW",
-      "close": 1083,
-      "change": -4,
-      "changePct": -0.36798528058877644,
-      "date": "2026-12-27"
+      "close": 1032,
+      "change": -51,
+      "changePct": -4.7091412742382275,
+      "date": "2026-12-28"
     }
   ]
 }
