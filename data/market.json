@@ -1,135 +1,135 @@
 {
-  "updated": "2026-12-30T02:06:17.794Z",
+  "updated": "2026-12-31T01:52:00.866Z",
   "items": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "group": "kr",
       "currency": "KRW",
-      "close": 5139.08984375,
-      "change": -107.34033203125,
-      "changePct": -2.045968943354247,
-      "date": "2026-12-28"
+      "close": 5238.43994140625,
+      "change": 99.35009765625,
+      "changePct": 1.9332235994487714,
+      "date": "2026-12-29"
     },
     {
       "symbol": "^KQ11",
       "name": "코스닥",
       "group": "kr",
       "currency": "KRW",
-      "close": 737.7000122070312,
-      "change": 0.47003173828125,
-      "changePct": 0.06375646009165167,
-      "date": "2026-12-28"
+      "close": 761.7999877929688,
+      "change": 24.0999755859375,
+      "changePct": 3.2669073047505903,
+      "date": "2026-12-29"
     },
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
       "group": "kr",
       "currency": "KRW",
-      "close": 181100,
-      "change": 2400,
-      "changePct": 1.3430330162283157,
-      "date": "2026-12-29"
+      "close": 176100,
+      "change": -5000,
+      "changePct": -2.7609055770292654,
+      "date": "2026-12-30"
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
       "group": "kr",
       "currency": "KRW",
-      "close": 1157000,
-      "change": 23000,
-      "changePct": 2.0282186948853616,
-      "date": "2026-12-29"
+      "close": 1124000,
+      "change": -33000,
+      "changePct": -2.8522039757994815,
+      "date": "2026-12-30"
     },
     {
       "symbol": "^DJI",
       "name": "다우존스",
       "group": "us",
       "currency": "USD",
-      "close": 50455.94140625,
-      "change": -25.98046875,
-      "changePct": -0.05146489631343893,
-      "date": "2026-12-29"
+      "close": 49962.51171875,
+      "change": -493.4296875,
+      "changePct": -0.977941692787202,
+      "date": "2026-12-30"
     },
     {
       "symbol": "^IXIC",
       "name": "나스닥",
       "group": "us",
       "currency": "USD",
-      "close": 24936.33203125,
-      "change": -154.298828125,
-      "changePct": -0.6149659169185335,
-      "date": "2026-12-29"
+      "close": 24729.818359375,
+      "change": -206.51171875,
+      "changePct": -0.8281560201641666,
+      "date": "2026-12-30"
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "group": "us",
       "currency": "USD",
-      "close": 7393.39990234375,
-      "change": -25.5703125,
-      "changePct": -0.344661209837982,
-      "date": "2026-12-29"
+      "close": 7331.43994140625,
+      "change": -61.9599609375,
+      "changePct": -0.8380442253347928,
+      "date": "2026-12-30"
     },
     {
       "symbol": "SOXL",
       "name": "SOXL",
       "group": "us",
       "currency": "USD",
-      "close": 39.63999938964844,
-      "change": 0.8699989318847656,
-      "changePct": 2.2440003136769344,
-      "date": "2026-12-28"
+      "close": 37.20000076293945,
+      "change": -2.4399986267089844,
+      "changePct": -6.155395217655235,
+      "date": "2026-12-29"
     },
     {
       "symbol": "GC=F",
       "name": "금 (온스)",
       "group": "cmd",
       "currency": "USD",
-      "close": 3603.10009765625,
-      "change": -43.599853515625,
-      "changePct": -1.1955975018348874,
-      "date": "2026-12-28"
+      "close": 3564.199951171875,
+      "change": -38.900146484375,
+      "changePct": -1.079629913964334,
+      "date": "2026-12-29"
     },
     {
       "symbol": "SI=F",
       "name": "은 (온스)",
       "group": "cmd",
       "currency": "USD",
-      "close": 41.553001403808594,
-      "change": -0.8709983825683594,
-      "changePct": -2.053079358274114,
-      "date": "2026-12-28"
+      "close": 41.132999420166016,
+      "change": -0.4200019836425781,
+      "changePct": -1.010762085657866,
+      "date": "2026-12-29"
     },
     {
       "symbol": "CL=F",
       "name": "WTI 원유 (배럴)",
       "group": "cmd",
       "currency": "USD",
-      "close": 79.88999938964844,
-      "change": -1.0400009155273438,
-      "changePct": -1.2850622903813727,
-      "date": "2026-12-28"
+      "close": 78.93000030517578,
+      "change": -0.9599990844726562,
+      "changePct": -1.2016511350694112,
+      "date": "2026-12-29"
     },
     {
       "symbol": "KRW-BTC",
       "name": "비트코인",
       "group": "crypto",
       "currency": "KRW",
-      "close": 65171000,
-      "change": -286000,
-      "changePct": -0.4369280596422079,
-      "date": "2026-12-29"
+      "close": 65981000,
+      "change": 810000,
+      "changePct": 1.2428841048932806,
+      "date": "2026-12-30"
     },
     {
       "symbol": "KRW-ETH",
       "name": "이더리움",
       "group": "crypto",
       "currency": "KRW",
-      "close": 2090000,
-      "change": 14000,
-      "changePct": 0.674373795761079,
-      "date": "2026-12-29"
+      "close": 2134000,
+      "change": 44000,
+      "changePct": 2.1052631578947367,
+      "date": "2026-12-30"
     },
     {
       "symbol": "KRW-XRP",
@@ -137,9 +137,9 @@
       "group": "crypto",
       "currency": "KRW",
       "close": 1016,
-      "change": -16,
-      "changePct": -1.550387596899225,
-      "date": "2026-12-29"
+      "change": 0,
+      "changePct": 0,
+      "date": "2026-12-30"
     }
   ]
 }
